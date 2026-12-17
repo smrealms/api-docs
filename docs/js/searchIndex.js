@@ -5171,6 +5171,11 @@ Search.appendIndex(
             "summary": "Create\u0020a\u0020new\u0020event.",
             "url": "classes/Smr-EnhancedWeaponEvent.html#method_createEvent"
         },                {
+            "fqsen": "\\Smr\\EnhancedWeaponEvent\u003A\u003ArollBonuses\u0028\u0029",
+            "name": "rollBonuses",
+            "summary": "Roll\u0020for\u0020weapon\u0020bonuses\u0020using\u0020whole\u0020percentages.\u0020Any\u0020remaining\u0020chance\u0020gives\u0020no\u0020bonus.",
+            "url": "classes/Smr-EnhancedWeaponEvent.html#method_rollBonuses"
+        },                {
             "fqsen": "\\Smr\\EnhancedWeaponEvent\u003A\u003AgetEventFromDatabase\u0028\u0029",
             "name": "getEventFromDatabase",
             "summary": "Convenience\u0020function\u0020to\u0020instantiate\u0020an\u0020event\u0020from\u0020a\u0020query\u0020result.",
