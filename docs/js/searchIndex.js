@@ -126,6 +126,11 @@ Search.appendIndex(
             "summary": "This\u0020function\u0020is\u0020a\u0020hack\u0020around\u0020the\u0020old\u0020style\u0020http\u0020forward\u0020mechanism.",
             "url": "namespaces/default.html#function_do_voodoo"
         },                {
+            "fqsen": "\\clearCaches\u0028\u0029",
+            "name": "clearCaches",
+            "summary": "Discard\u0020cached\u0020game\u0020states.\u0020Especially\u0020useful\u0020for\u0020long\u002Drunning\u0020processes\u0020to\nrebuild\u0020new\u0020caches\u0020without\u0020manually\u0020forcing\u0020updates\u0020in\u0020individual\u0020calls.",
+            "url": "namespaces/default.html#function_clearCaches"
+        },                {
             "fqsen": "\\saveAllAndReleaseLock\u0028\u0029",
             "name": "saveAllAndReleaseLock",
             "summary": "",
@@ -10363,7 +10368,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Smr\\Player\u003A\u003AgetTurns\u0028\u0029",
             "name": "getTurns",
-            "summary": "",
+            "summary": "Return\u0020the\u0020turns\u0020at\u0020the\u0020last\u0020access\u0020time.",
             "url": "classes/Smr-Player.html#method_getTurns"
         },                {
             "fqsen": "\\Smr\\Player\u003A\u003AhasTurns\u0028\u0029",
@@ -10410,6 +10415,11 @@ Search.appendIndex(
             "name": "getTurnsGained",
             "summary": "",
             "url": "classes/Smr-Player.html#method_getTurnsGained"
+        },                {
+            "fqsen": "\\Smr\\Player\u003A\u003AgetTurnsAtTime\u0028\u0029",
+            "name": "getTurnsAtTime",
+            "summary": "Get\u0020expected\u0020number\u0020of\u0020turns\u0020at\u0020a\u0020given\u0020time.",
+            "url": "classes/Smr-Player.html#method_getTurnsAtTime"
         },                {
             "fqsen": "\\Smr\\Player\u003A\u003AupdateTurns\u0028\u0029",
             "name": "updateTurns",
